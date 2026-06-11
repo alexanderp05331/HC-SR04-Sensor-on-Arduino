@@ -1,0 +1,15 @@
+Necessary Components:
+
+HC-SR04 Ultrasonic Sensor
+Two 560-ohm resistors
+1 Red/Green LED
+8 Wires (Male to Male)
+
+The code can be used and uploaded through either the Arduino IDE or the PlatformIO extension on Visual Studio Code. 
+
+On PlatformIO you will need the program to recognize the board being used. This can be done through the platformio.ini file adding:
+
+upload_port = /location of board/
+
+You can find the location of the board files through the Arduino IDE under Tools > Port: "/board location/"
+
